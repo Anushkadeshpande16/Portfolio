@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anushka Deshpande | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* ====== COLORS ====== */
+        :root {
+            --bg-dark: #1a1a1d;            /* Dark Grey Background */
+            --bg-light: #242427;           /* Slightly lighter dark */
+            --text-white: #ffffff;
+            --text-light: #cfcfcf;
+            --neon-purple: #d400ff;        /* Neon Purple Accent */
+            --neon-pink: #ff4dd4;          /* Alternative accent */
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: var(--bg-dark);
+            color: var(--text-white);
+        }
+
+        /* ====== NAVBAR ====== */
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 20px 0;
+            background: var(--bg-light);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: var(--text-white);
+            text-decoration: none;
+            font-size: 18px;
+            position: relative;
+            padding-bottom: 5px;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: var(--neon-purple);
+        }
+
+        nav a.active::after {
+            content: "";
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: var(--neon-purple);
+        }
+
+        /* ====== SECTIONS ====== */
+        section {
+            padding: 80px 10%;
+        }
+
+        /* ====== HOME SECTION ====== */
+        .home h1 {
+            font-size: 48px;
+            font-weight: 700;
+        }
+
+        .home h1 span {
+            color: var(--neon-purple);
+        }
+
+        .home p {
+            margin-top: 15px;
+            color: var(--text-light);
+            max-width: 600px;
+            line-height: 1.7;
+        }
+
+        .buttons {
+            margin-top: 30px;
+            display: flex;
+            gap: 15px;
+        }
+
+        .btn {
+            padding: 12px 26px;
+            border: 2px solid var(--neon-purple);
+            border-radius: 6px;
+            color: var(--neon-purple);
+            background: transparent;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            background: var(--neon-purple);
+            color: var(--bg-dark);
+        }
+
+        /* ====== ABOUT SECTION ====== */
+        .about h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: var(--neon-purple);
+        }
+
+        .about p {
+            color: var(--text-light);
+            max-width: 700px;
+            line-height: 1.8;
+        }
+
+        /* ====== EDUCATION SECTION ====== */
+        .education h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: var(--neon-purple);
+        }
+
+        .edu-card {
+            background: var(--bg-light);
+            padding: 25px;
+            margin-bottom: 20px;
+            border-left: 4px solid var(--neon-purple);
+            border-radius: 8px;
+        }
+
+        .edu-card h3 {
+            font-size: 22px;
+            color: var(--text-white);
+        }
+
+        .edu-card p {
+            margin-top: 5px;
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: var(--text-light);
+            border-top: 1px solid #333;
+            margin-top: 40px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+    </nav>
+
+    <!-- HOME -->
+    <section class="home" id="home">
+        <h1>Hi! I'm <span>Anushka Deshpande</span></h1>
+        <p>Student at Jaypee University Of Engineering And Technology, Guna</p>
+
+        <div class="buttons">
+            <button class="btn">Contact</button>
+            <button class="btn">Download CV</button>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <h2>About Me</h2>
+        <p>
+            I’m a first-year CSE Data Science student exploring programming,
+            analytics, and modern technologies. I’m passionate about learning,
+            experimenting, and developing a strong foundation in tech.  
+            I aim to grow into a skilled professional with hands-on experience in solving real-world problems.
+        </p>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="education" id="education">
+        <h2>Education</h2>
+
+        <div class="edu-card">
+            <h3>Saint S.R.S Hr. Sec. Public School, Ganj Basoda (M.P.)</h3>
+            <p>Completed Class 12th with **89%** in PCM stream.</p>
+        </div>
+
+        <div class="edu-card">
+            <h3>Jaypee University of Engineering and Technology, Guna</h3>
+            <p>Currently pursuing **B.Tech in Data Science** under Computer Science Engineering.</p>
+        </div>
+
+    </section>
+
+    <footer>
+        © 2025 Anushka Deshpande | Portfolio
+    </footer>
+
+</body>
+</html>
